@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1O2 Agency - معرض أعمالنا</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d13;
+            color: #ffffff;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #00ffcc; /* اللون الفسفوري الرايق للوكالة */
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #888899;
+            font-size: 1.1rem;
+        }
+
+        .showcase-container {
+            width: 100%;
+            max-width: 800px;
+            background: #1a1a24;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            border: 1px solid #2a2a3a;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* أبعاد 16:9 السينمائية */
+            background-color: #000;
+        }
+
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .project-details {
+            padding: 25px;
+        }
+
+        .project-details h3 {
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .project-details p {
+            color: #a0a0b0;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>وكالة 1O2 للحلول الذكية</h1>
+        <p>مستقبل منيو المطاعم والكافيهات التفاعلية</p>
+    </header>
+
+    <div class="showcase-container">
+        <div class="video-wrapper">
+            <!-- كود الفيديو المتظبط للموبايل واللاب توب -->
+            <video controls playsinline muted preload="metadata">
+                <source src="main-showcase.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+        </div>
+        <div class="project-details">
+            <h3>🎥 فيديو برومو الوكالة (Smart Menu Preview)</h3>
+            <p>شوف تجربة المنيو الذكي والـ QR Code في الملعب.. سرعة، سلاسة، وتصميم يبهر الزبون ويزود مبيعات مطعمك.</p>
+        </div>
+    </div>
+
+</body>
+</html>
